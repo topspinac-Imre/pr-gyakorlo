@@ -7,3 +7,7 @@ def test_koszont_alap():
 
 def test_koszont_mas_nev():
     assert koszont("Béla") == "Szia, Béla!"
+
+
+def test_koszont_ures_nev():
+    assert koszont("") == "Szia, !"
